@@ -1,0 +1,6 @@
+{
+  "name": "CricMind AI",
+  "description": "An interactive tactical cricket strategy simulator. Set up iconic match scenarios, place your fielders on an active 2D field map, customize tactics, and receive detailed AI coaching feedback with real-time probability simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
